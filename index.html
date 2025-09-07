@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <link rel="apple-touch-icon" sizes="180x180" href="img/favicon.png">
+  <link rel="icon" href="img/eagle.png" type="image/png">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="css/style.css">
+  <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+  <title>TCBC</title>
+  <!-- Font Awesome for icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+</head>
+<body>
+
+  <!-- ================= PRELOADER ================= -->
+  <div id="preloader">
+    <div class="loader-logo">
+      <img src="img/eagle.png" alt="Logo" />
+      <p class="loader-text">Welcome to Our Official Page</p>
+    </div>
+  </div>
+
+  <!-- ================= HEADER ================= -->
+  <header>
+    <div class="logo-title">
+      <img src="img/eagle.png" alt="Logo" />
+      <h1>The Christian Brethren Church</h1>
+    </div>
+    <nav>
+      <ul class="nav-links">
+        <li><a href="#home" class="active">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="sermons.html">Sermons</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="donate.html">Donate Now</a></li>
+      </ul>
+      <div class="hamburger"><i class="fa fa-bars"></i></div>
+    </nav>
+    <!-- Side Nav -->
+    <div class="side-nav" id="sideNav">
+      <span class="close-btn"><i class="fa fa-times"></i></span>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#sermons">Sermons</a></li>
+        <li><a href="#blog">Blog</a></li>
+        <li><a href="#" id="sideDonateBtn">Donate Now</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <!-- ================= HERO SECTION ================= -->
+  <section id="home" class="hero">
+    <video autoplay muted loop class="background-video">
+      <source src="vid/Clip6.mp4" type="video/mp4" />
+    </video>
+    <div class="hero-content">
+      <div class="hero-left">
+        <h2>Welcome to The Christian Brethren Church</h2>
+        <p>Raising An Army Of True Belivers</p>
+      </div>
+      <div class="hero-right">
+        <button>Learn More</button>
+        <a href="https://www.youtube.com/watch?v=t-wG29TxkEc&list=RDt-wG29TxkEc&start_radio=1" target="_blank" class="watch-live-btn">
+          <i class="fa fa-play"></i> Watch Live
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= ABOUT SECTION ================= -->
+  <section id="about" class="about">
+    <div class="about-container">
+      <div class="about-image"  data-aos="fade-right">
+        <img src="img/new (6).jpg" alt="About" />
+      </div>
+      <div class="about-text" data-aos="fade-left">
+        <h2>About Us</h2>
+        <p>The Brethren Fellowship had its origin at the University of Ife 
+            (now Obafemi Awolowo University, Ile-Ife, Nigeria). From there, 
+            the young group of Christians on leaving school, got together 
+            with others in Lagos to form what was known as The Brethren 
+            Fellowship. The fellowship has since become The Christian Brethren
+            Church. <br> <br>
+            From the modest beginning in the late 1970s, the church with its 
+            outreach ministries has propagated the gospel with all gust and grace, 
+            emblazoning the word of God in the nooks and corners of Nigeria and 
+            beyond; resulting in the establishment of fellowship centers all 
+            over Nigeria, Togo and Republic of Benin. <br> <br>
+            Our ministrations fulfill the commission of the Midnight Crier: 
+            Behold the bridegroom cometh, go ye out to meet Him (Matthew 25:6). 
+            This is what we call the “End Time Message.”
+        </p>
+        <a href="about.html" class="btn">Learn More</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= SERMONS SECTION ================= -->
+<section id="sermons" class="sermons">
+  <h2>Latest Sermons</h2>
+
+  <div class="sermon-slider-container">
+    <div class="sermon-slider">
+      <div class="sermon-item" data-yt="nQWFzMvCfLE">
+        <img src="img/new (7).jpg" alt="Sermon Thumbnail" />
+        <div class="play-btn"><i class="fa fa-play"></i></div>
+      </div>
+      <div class="sermon-item" data-yt="nQWFzMvCfLE">
+        <img src="https://via.placeholder.com/600x350" alt="Sermon Thumbnail" />
+        <div class="play-btn"><i class="fa fa-play"></i></div>
+      </div>
+      <div class="sermon-item" data-yt="nQWFzMvCfLE">
+        <img src="https://via.placeholder.com/600x350" alt="Sermon Thumbnail" />
+        <div class="play-btn"><i class="fa fa-play"></i></div>
+      </div>
+      <div class="sermon-item" data-yt="dQw4w9WgXcQ">
+        <img src="https://via.placeholder.com/600x350" alt="Sermon Thumbnail" />
+        <div class="play-btn"><i class="fa fa-play"></i></div>
+      </div>
+      <div class="sermon-item" data-yt="ysz5S6PUM-U">
+        <img src="https://via.placeholder.com/600x350" alt="Sermon Thumbnail" />
+        <div class="play-btn"><i class="fa fa-play"></i></div>
+      </div>
+      <div class="sermon-item" data-yt="aqz-KE-bpKQ">
+        <img src="https://via.placeholder.com/600x350" alt="Sermon Thumbnail" />
+        <div class="play-btn"><i class="fa fa-play"></i></div>
+      </div>
+    </div>
+
+    <!-- Slider Controls -->
+    <div class="slider-controls">
+      <span class="slider-btn prev"><i class="fa fa-chevron-left"></i></span>
+      <span class="slider-btn next"><i class="fa fa-chevron-right"></i></span>
+    </div>
+  </div>
+
+  <div class="sermon-btn-container">
+    <a href="sermons.html" class="btn">Our Sermons</a>
+  </div>
+</section>
+
+<!-- ================= LEADERSHIP SECTION ================= -->
+  <section id="leadership" class="leadership">
+  <h2>Our Leadership</h2>
+
+  <!-- FEATURED LEADER (1 box centered) -->
+  <div class="featured-leader">
+    <div class="leader-card">
+      <img src="img/new (6).jpg" alt="Leader" class="leader-img" />
+      <h3>Pastor Afolabi Oladele</h3>
+      <h4>Senior Pastor</h4>
+      <p>Pastor Afolabi Rasaq Oladele has blazed the trail <br> as a minister of the gospel in his University 
+        days <br> at the then University of Ife.
+      </p>
+      <div class="social-icons">
+        <a href="https://www.facebook.com/tcbcng" target="_blank"><i class="fa-brands fa-facebook"></i></a>
+        <a href="https://www.x.com/tcbcng" target="_blank"><i class="fa-brands fa-twitter"></i></a>
+        <a href="https://m.youtube.com/c/TheChristianBrethrenChurch" target="_blank"><i class="fa-brands fa-youtube"></i></a>
+      </div>
+    </div>
+  </div>
+
+  <!-- GRID LEADERS (6 boxes below, 3 per row) -->
+
+  <div class="leaders-grid">
+    <div class="leader-card">
+      <img src="img/new (6).jpg" alt="Leader" class="leader-img" />
+      <h3>Pastor Dele Oyeleru</h3>
+      <h4>Associate Pastor</h4>
+      <p><b>Pastor Dele Oyeleru</b> is one of the Pastors of the Church, 
+        combining this job with his personal Ministry, 
+        The Builder’s Ministry.
+      </p>
+      <div class="social-icons">
+        <a href="https://www.facebook.com/tcbcng" target="_blank"><i class="fa-brands fa-facebook"></i></a>
+        <a href="https://www.x.com/tcbcng" target="_blank"><i class="fa-brands fa-twitter"></i></a>
+        <a href="https://m.youtube.com/c/TheChristianBrethrenChurch" target="_blank"><i class="fa-brands fa-youtube"></i></a>
+      </div>
+    </div>
+
+    <div class="leader-card">
+      <img src="img/new (6).jpg" alt="Leader" class="leader-img" />
+      <h3>Pastor Andrew Mordgridge</h3>
+      <h4>Associate Pastor</h4>
+      <p><b>Pastor Andrew Morgridge</b> gave his life to Christ in 1986 and immediately began to witness to 
+        others about the saving grace in Jesus Christ.
+      </p>
+      <div class="social-icons">
+        <a href="https://web.facebook.com/toTheCityofGod" target="_blank"><i class="fa-brands fa-facebook"></i></a>
+        <a href="https://twitter.com/toTheCityofGod" target="_blank"><i class="fa-brands fa-twitter"></i></a>
+        <a href="https://www.youtube.com/@toTheCityofGod" target="_blank"><i class="fa-brands fa-youtube"></i></a>
+      </div>
+    </div>
+
+    <div class="leader-card">
+      <img src="img/new (6).jpg" alt="Leader" class="leader-img" />
+      <h3>Pastor Tokunbo Oshokoya</h3>
+      <h4>Associate Pastor</h4>
+      <p><b>Pastor Ebenezer Olatokunbo Oshokoya</b> was called and specially anointed for the revelatory teaching 
+        of the end time message and indeed the Gospel in general. 
+      </p>
+      <div class="social-icons">
+        <a href="https://www.facebook.com/photizo.ministries" target="_blank"><i class="fa-brands fa-facebook"></i></a>
+        <a href="https://x.com/PhotizoMinistry" target="_blank"><i class="fa-brands fa-twitter"></i></a>
+        <a href="https://youtube.com/@photizoatmospwermedia7616" target="_blank"><i class="fa-brands fa-youtube"></i></a>
+      </div>
+    </div>
+    <div class="leader-card">
+      <img src="img/new (6).jpg" alt="Leader" class="leader-img" />
+      <h3>Pastor Louis Akanimo</h3>
+      <h4>Associate Pastor</h4>
+      <p></p>
+      <div class="social-icons">
+        <a href="https://www.facebook.com/tcbcng" target="_blank"><i class="fa-brands fa-facebook"></i></a>
+        <a href="https://www.x.com/tcbcng" target="_blank"><i class="fa-brands fa-twitter"></i></a>
+        <a href="https://m.youtube.com/c/TheChristianBrethrenChurch" target="_blank"><i class="fa-brands fa-youtube"></i></a>
+      </div>
+    </div>
+
+    <div class="leader-card">
+      <img src="img/new (6).jpg" alt="Leader" class="leader-img" />
+      <h3>Pastor Yomi Omolayo</h3>
+      <h4>Associate Pastor</h4>
+      <p></p>
+      <div class="social-icons">
+        <a href="https://www.facebook.com/tcbcng" target="_blank"><i class="fa-brands fa-facebook"></i></a>
+        <a href="https://www.x.com/tcbcng" target="_blank"><i class="fa-brands fa-twitter"></i></a>
+        <a href="https://m.youtube.com/c/TheChristianBrethrenChurch" target="_blank"><i class="fa-brands fa-youtube"></i></a>
+      </div>
+    </div>
+
+    <div class="leader-card">
+      <img src="img/new (6).jpg" alt="Leader" class="leader-img" />
+      <h3>Pastor David Nkenchor</h3>
+      <h4>Associate Pastor</h4>
+      <p></p>
+      <div class="social-icons">
+        <div class="social-icons">
+        <a href="https://www.facebook.com/tcbcng" target="_blank"><i class="fa-brands fa-facebook"></i></a>
+        <a href="https://www.x.com/tcbcng" target="_blank"><i class="fa-brands fa-twitter"></i></a>
+        <a href="https://m.youtube.com/c/TheChristianBrethrenChurch" target="_blank"><i class="fa-brands fa-youtube"></i></a>
+      </div>
+    </div>
+
+    
+  </div>
+</section>
+
+
+  <!-- ================= Photo Slide SECTION ================= -->
+  <section id="slider-section" class="slider-section">
+  <div class="slider-container">
+    <div class="slider-track">
+      <img src="img/new (4).jpg" alt="Slide 1" />
+      <img src="img/new (6).jpg" alt="Slide 2" />
+      <img src="img/new (6).jpg" alt="Slide 3" />
+      <img src="img/new (6).jpg" alt="Slide 4" />
+      <img src="img/new (6).jpg" alt="Slide 5" />
+      <img src="img/new (6).jpg" alt="Slide 6" />
+      <img src="img/new (6).jpg" alt="Slide 7" />
+    </div>
+  </div>
+
+  <div class="slider-dots">
+    <span class="dot active" data-index="0"></span>
+    <span class="dot" data-index="1"></span>
+    <span class="dot" data-index="2"></span>
+    <span class="dot" data-index="3"></span>
+    <span class="dot" data-index="4"></span>
+    <span class="dot" data-index="5"></span>
+    <span class="dot" data-index="6"></span>
+  </div>
+</section>
+
+  <!-- ================= CONTACT US SECTION ================= -->
+  <!--<section id="contact" class="contact">
+    <h2>Contact Us</h2>
+    <p>Grey’s Office Contact Section Placeholder</p>
+  </section>-->
+
+  <!-- ================= INFO BOX SECTION ================= -->
+  <section class="info-boxes">
+    <div class="logo-add">
+      <div class="logo-title">
+      <img src="img/eagle.png" alt="Logo" />
+      <h3>The Christian Brethren Church</h3>
+      </div>
+      <p>16, Brethren Avenue, Iyana-Ejigbo, Lagos</p>
+      <p>P.O. Box 4898, Marina, Lagos</p>
+      <p><i class="fa fa-phone"></i> 08033628796</p>
+      <p><i class="fa fa-envelope"></i> brethrenlagos@yahoo.com</p></div>
+    <div class="info-box">
+      <h3>Quick Links</h3>
+      <ul>
+        <li><a href="#">Community Outreach</a></li>
+        <li><a href="#">Prayer Meetings</a></li>
+        <li><a href="#">Blog</a></li>
+        <li><a href="#">Workers Dept</a></li>
+      </ul>
+    </div>
+    <div class="info-box">
+      <h3>More Links</h3>
+      <ul>
+        <li><a href="#">Youth Ministry</a></li>
+        <li><a href="#">Children Ministry</a></li>
+        <li><a href="#">Blog</a></li>
+        <li><a href="#">Youth Camp</a></li>
+      </ul>
+    </div>
+    <div class="info-box">
+      <h3>Devotionals</h3>
+      <form>
+        <input type="email" placeholder="Enter Email" />
+        <button type="submit">Subscribe</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- ================= FOOTER ================= -->
+  <footer>
+  <p class="footer-text">&copy; 2025 The Christian Brethren Church. All rights reserved.</p>
+</footer>
+
+  <!-- ================= SCROLL TO TOP ================= -->
+  <button id="scrollTop"><i class="fa fa-arrow-up"></i></button>
+<script src="js/script.js"></script>
+<script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+<script>
+  AOS.init({
+    once: false, // ❗️Set to false to allow re-animation every time
+    duration: 800, // You can adjust this speed
+    offset: 100, // Trigger animation when 100px from viewport
+  });
+</script>
+</body>
+</html>

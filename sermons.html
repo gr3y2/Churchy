@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+    <link rel="apple-touch-icon" sizes="180x180" href="img/favicon.png">
+  <link rel="icon" href="img/eagle.png" type="image/png">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sermons | The Christian Brethren Church</title>
+  <link rel="stylesheet" href="style3.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+
+  <!-- ========== LOADER ========== -->
+  <div id="loader" class="loader">
+    <div class="loader-img">
+      <img src="img/eagle.png" alt="Loading" />
+    </div>
+    <p class="loader-text">Loading sermons...</p>
+  </div>
+
+  <!-- ========== HEADER ========== -->
+  <header class="main-header">
+    <div class="logo-title">
+      <img src="img/eagle.png" alt="Church Logo" class="logo" />
+      <h1>The Christian Brethren Church</h1>
+    </div>
+    <nav class="navbar">
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="sermons.html" class="active">Sermons</a></li>
+        <li><a href="#">Blog</a></li>
+        <li><a href="#" id="donateBtn">Donate Now</a></li>
+      </ul>
+      <div class="hamburger" id="openNav">&#9776;</div>
+    </nav>
+  </header>
+
+  <!-- ========== SIDE NAV FOR MOBILE ========== -->
+  <div id="sideNav" class="side-nav">
+    <span class="close-btn" id="closeNav">&times;</span>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About Us</a></li>
+      <li><a href="sermons.html" class="active">Sermons</a></li>
+      <li><a href="#">Blog</a></li>
+      <li><a href="#" id="sideDonateBtn">Donate Now</a></li>
+    </ul>
+  </div>
+
+  <!-- ========== DONATE MODAL ========== -->
+  <div id="donateModal" class="modal">
+    <div class="modal-content">
+      <span class="close-modal" id="closeModal">&times;</span>
+      <h2>Support Our Mission</h2>
+      <p>Enter your email below to support or subscribe to our newsletter.</p>
+      <form id="donateForm">
+        <input type="email" placeholder="Your Email" required />
+        <button type="submit">Subscribe</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- ========== HERO SECTION ========== -->
+  <section class="hero parallax-hero">
+    <h2>Sermons & Teachings</h2>
+    <hr class="hero-line" />
+  </section>
+
+  <!-- ========== SECTION 2 ========== -->
+  <section class="intro-section">
+    <h3 class="bordered-title">Faith Comes by Hearing</h3>
+    <p class="section-description">
+      Watch and listen to powerful teachings and sermons that strengthen your walk with Christ and keep you alert in these end times.
+    </p>
+  </section>
+
+  <!-- ========== SERMON GRID ========== -->
+  <section class="sermon-grid">
+
+    <!-- SERMON BOX -->
+    <div class="sermon-box">
+      <div class="video-wrapper">
+        <span class="video-date">Aug 1, 2025</span>
+        <div class="video-container">
+          <iframe class="sermon-video" data-src="vid/Clip6.mp4" allowfullscreen></iframe>
+          <div class="play-overlay"><i class="fa fa-play"></i></div>
+        </div>
+      </div>
+      <div class="video-meta">
+        <span class="video-subtitle-left">The End Time Call</span>
+        <span class="video-subtitle-right">Pastor James</span>
+      </div>
+      <p class="video-description">A powerful reminder to stay grounded as we await Christ’s return.</p>
+    </div>
+
+    <!-- Repeat and customize below boxes -->
+    <!-- SAMPLE COPY -->
+    <div class="sermon-box">
+      <div class="video-wrapper">
+        <span class="video-date">Aug 3, 2025</span>
+        <div class="video-container">
+          <iframe class="sermon-video" data-src="https://www.youtube.com/embed/Bey4XXJAqS8" allowfullscreen></iframe>
+          <div class="play-overlay"><i class="fa fa-play"></i></div>
+        </div>
+      </div>
+      <div class="video-meta">
+        <span class="video-subtitle-left">Faith That Overcomes</span>
+        <span class="video-subtitle-right">Pastor Ruth</span>
+      </div>
+      <p class="video-description">A sermon on walking by faith in a doubting generation.</p>
+    </div>
+
+    <div class="sermon-box">
+      <div class="video-wrapper">
+        <span class="video-date">Aug 3, 2025</span>
+        <div class="video-container">
+          <iframe class="sermon-video" data-src="https://www.youtube.com/embed/Bey4XXJAqS8" allowfullscreen></iframe>
+          <div class="play-overlay"><i class="fa fa-play"></i></div>
+        </div>
+      </div>
+      <div class="video-meta">
+        <span class="video-subtitle-left">Faith That Overcomes</span>
+        <span class="video-subtitle-right">Pastor Ruth</span>
+      </div>
+      <p class="video-description">A sermon on walking by faith in a doubting generation.</p>
+    </div>
+
+    <div class="sermon-box">
+      <div class="video-wrapper">
+        <span class="video-date">Aug 3, 2025</span>
+        <div class="video-container">
+          <iframe class="sermon-video" data-src="https://www.youtube.com/embed/Bey4XXJAqS8" allowfullscreen></iframe>
+          <div class="play-overlay"><i class="fa fa-play"></i></div>
+        </div>
+      </div>
+      <div class="video-meta">
+        <span class="video-subtitle-left">Faith That Overcomes</span>
+        <span class="video-subtitle-right">Pastor Ruth</span>
+      </div>
+      <p class="video-description">A sermon on walking by faith in a doubting generation.</p>
+    </div>
+
+    <div class="sermon-box">
+      <div class="video-wrapper">
+        <span class="video-date">Aug 3, 2025</span>
+        <div class="video-container">
+          <iframe class="sermon-video" data-src="https://www.youtube.com/embed/Bey4XXJAqS8" allowfullscreen></iframe>
+          <div class="play-overlay"><i class="fa fa-play"></i></div>
+        </div>
+      </div>
+      <div class="video-meta">
+        <span class="video-subtitle-left">Faith That Overcomes</span>
+        <span class="video-subtitle-right">Pastor Ruth</span>
+      </div>
+      <p class="video-description">A sermon on walking by faith in a doubting generation.</p>
+    </div>
+
+    <div class="sermon-box">
+      <div class="video-wrapper">
+        <span class="video-date">Aug 3, 2025</span>
+        <div class="video-container">
+          <iframe class="sermon-video" data-src="https://www.youtube.com/embed/Bey4XXJAqS8" allowfullscreen></iframe>
+          <div class="play-overlay"><i class="fa fa-play"></i></div>
+        </div>
+      </div>
+      <div class="video-meta">
+        <span class="video-subtitle-left">Faith That Overcomes</span>
+        <span class="video-subtitle-right">Pastor Ruth</span>
+      </div>
+      <p class="video-description">A sermon on walking by faith in a doubting generation.</p>
+    </div>
+
+    <div class="sermon-box">
+      <div class="video-wrapper">
+        <span class="video-date">Aug 3, 2025</span>
+        <div class="video-container">
+          <iframe class="sermon-video" data-src="https://www.youtube.com/embed/Bey4XXJAqS8" allowfullscreen></iframe>
+          <div class="play-overlay"><i class="fa fa-play"></i></div>
+        </div>
+      </div>
+      <div class="video-meta">
+        <span class="video-subtitle-left">Faith That Overcomes</span>
+        <span class="video-subtitle-right">Pastor Ruth</span>
+      </div>
+      <p class="video-description">A sermon on walking by faith in a doubting generation.</p>
+    </div>
+
+    <div class="sermon-box">
+      <div class="video-wrapper">
+        <span class="video-date">Aug 3, 2025</span>
+        <div class="video-container">
+          <iframe class="sermon-video" data-src="https://www.youtube.com/embed/Bey4XXJAqS8" allowfullscreen></iframe>
+          <div class="play-overlay"><i class="fa fa-play"></i></div>
+        </div>
+      </div>
+      <div class="video-meta">
+        <span class="video-subtitle-left">Faith That Overcomes</span>
+        <span class="video-subtitle-right">Pastor Ruth</span>
+      </div>
+      <p class="video-description">A sermon on walking by faith in a doubting generation.</p>
+    </div>
+
+    <div class="sermon-box">
+      <div class="video-wrapper">
+        <span class="video-date">Aug 3, 2025</span>
+        <div class="video-container">
+          <iframe class="sermon-video" data-src="https://www.youtube.com/embed/Bey4XXJAqS8" allowfullscreen></iframe>
+          <div class="play-overlay"><i class="fa fa-play"></i></div>
+        </div>
+      </div>
+      <div class="video-meta">
+        <span class="video-subtitle-left">Faith That Overcomes</span>
+        <span class="video-subtitle-right">Pastor Ruth</span>
+      </div>
+      <p class="video-description">A sermon on walking by faith in a doubting generation.</p>
+    </div>
+</section>
+
+  <!-- ========== INFO BOXES ========== -->
+  <section class="info-boxes">
+    <div class="logo-add">
+  <div class="logo-title">
+    <img src="img/eagle.png" alt="Logo" />
+    <h3>The Christian Brethren Church</h3>
+  </div>
+
+  <p>16, Brethren Avenue, Iyana-Ejigbo, Lagos</p>
+  <p>P.O. Box 4898, Marina, Lagos</p>
+  <p><i class="fa fa-phone"></i> 08033628796</p>
+  <p><i class="fa fa-envelope"></i> brethrenlagos@yahoo.com</p>
+
+  <!-- ✅ Social Icons placed *after* all the info -->
+  <div class="social-icons">
+    <a href="https://facebook.com" target="_blank" aria-label="Facebook">
+      <i class="fab fa-facebook"></i>
+    </a>
+    <a href="https://twitter.com" target="_blank" aria-label="Twitter">
+      <i class="fab fa-twitter"></i>
+    </a>
+    <a href="https://instagram.com" target="_blank" aria-label="Instagram">
+      <i class="fab fa-instagram"></i>
+    </a>
+    <a href="https://youtube.com" target="_blank" aria-label="YouTube">
+      <i class="fab fa-youtube"></i>
+    </a>
+  </div>
+</div>
+    <div class="info-box">
+      <h3>Quick Links</h3>
+      <ul>
+        <li><a href="#">Community Outreach</a></li>
+        <li><a href="#">Prayer Meetings</a></li>
+        <li><a href="#">Blog</a></li>
+        <li><a href="#">Workers Dept</a></li>
+      </ul>
+    </div>
+    <div class="info-box">
+      <h3>More Links</h3>
+      <ul>
+        <li><a href="#">Youth Ministry</a></li>
+        <li><a href="#">Children Ministry</a></li>
+        <li><a href="#">Blog</a></li>
+        <li><a href="#">Youth Camp</a></li>
+      </ul>
+    </div>
+    <div class="info-box">
+      <h3>Devotionals</h3>
+      <form>
+        <input type="email" placeholder="Enter Email" />
+        <button type="submit">Subscribe</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer>
+    <p>&copy; 2025 The Christian Brethren Church. All rights reserved.</p>
+  </footer>
+
+  <!-- ========== SCROLL TO TOP BUTTON ========== -->
+  <button id="scrollToTopBtn" title="Go to top"><i class="fas fa-arrow-up"></i></button>
+
+<!-- ======= VIDEO MODAL ======= -->
+<div id="videoModal" class="video-modal">
+  <div class="video-modal-content">
+    <span id="closeVideoModal" class="close-video-modal">&times;</span>
+    <iframe id="modalVideoFrame" allowfullscreen controls></iframe>
+  </div>
+</div>
+
+  <!-- ========== SCRIPT ========== -->
+  <script src="https://unpkg.com/scrollreveal"></script>
+  <script>
+   // ===== Loader =====
+  window.addEventListener("load", () => {
+    const loader = document.querySelector(".loader");
+    setTimeout(() => {
+      loader.style.display = "none";
+    }, 4000);
+  });
+
+  // ===== Scroll to Top Button =====
+  const scrollBtn = document.getElementById("scrollToTopBtn");
+  window.onscroll = () => {
+    scrollBtn.style.display = document.documentElement.scrollTop > 400 ? "block" : "none";
+  };
+  scrollBtn.addEventListener("click", () => {
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  });
+
+  // ===== ScrollReveal Animations =====
+  ScrollReveal({
+    distance: '50px',
+    duration: 1000,
+    easing: 'ease-out',
+    reset: false
+  });
+
+  ScrollReveal().reveal('.hero', { origin: 'top', delay: 200 });
+  ScrollReveal().reveal('.intro-section', { origin: 'bottom', delay: 300 });
+  ScrollReveal().reveal('.sermon-box', { interval: 150, origin: 'bottom' });
+  ScrollReveal().reveal('.info-boxes', { origin: 'bottom', delay: 300 });
+  ScrollReveal().reveal('footer', { origin: 'bottom', delay: 400 });
+
+  // ===== Donate Modal Logic =====
+  const donateBtn = document.getElementById('donateBtn');
+  const sideDonateBtn = document.getElementById('sideDonateBtn');
+  const donateModal = document.getElementById('donateModal');
+  const closeModal = document.getElementById('closeModal');
+
+  donateBtn?.addEventListener('click', (e) => {
+    e.preventDefault();
+    donateModal.style.display = 'flex';
+  });
+
+  sideDonateBtn?.addEventListener('click', (e) => {
+    e.preventDefault();
+    donateModal.style.display = 'flex';
+    document.getElementById('sideNav').style.right = '-100%';
+  });
+
+  closeModal?.addEventListener('click', () => {
+    donateModal.style.display = 'none';
+  });
+
+  window.addEventListener('click', (e) => {
+    if (e.target === donateModal) {
+      donateModal.style.display = 'none';
+    }
+  });
+
+  // ===== Side Nav Toggle =====
+  const openNav = document.getElementById('openNav');
+  const closeNav = document.getElementById('closeNav');
+  const sideNav = document.getElementById('sideNav');
+
+  openNav?.addEventListener('click', () => {
+    sideNav.style.right = '0';
+  });
+
+  closeNav?.addEventListener('click', () => {
+    sideNav.style.right = '-100%';
+  });
+
+  // ===== VIDEO MODAL LOGIC =====
+  const playIcons = document.querySelectorAll(".play-overlay");
+  const videoModal = document.getElementById("videoModal");
+  const modalVideoFrame = document.getElementById("modalVideoFrame");
+  const closeVideoModal = document.getElementById("closeVideoModal");
+
+  playIcons.forEach(icon => {
+    icon.addEventListener("click", () => {
+      const iframe = icon.parentElement.querySelector("iframe");
+      const videoSrc = iframe.getAttribute("data-src");
+      modalVideoFrame.src = videoSrc + "?autoplay=1&controls=1";
+      videoModal.style.display = "flex";
+    });
+  });
+
+  closeVideoModal?.addEventListener("click", () => {
+    videoModal.style.display = "none";
+    modalVideoFrame.src = "";
+  });
+
+  window.addEventListener("click", (e) => {
+    if (e.target === videoModal) {
+      videoModal.style.display = "none";
+      modalVideoFrame.src = "";
+    }
+  });
+  </script>
+</body>
+</html>
